@@ -43,6 +43,8 @@ in
           extraOptions = [
             "--network=host"
             "--user=1000:1000"
+            "--device=/dev/serial/by-id/usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_1aab1472e2a3ef11b3ba42bd61ce3355-if00-port0:/dev/zigbee"
+            "--group-add=${toString config.users.groups.dialout.gid}"
           ];
         };
       }
